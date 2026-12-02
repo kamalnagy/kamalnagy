@@ -1,4 +1,5 @@
 import React from 'react';
+import arcadium from '@/assets/brands/arcadium.png.asset.json';
 import arrafni from '@/assets/brands/3arrafni.png.asset.json';
 import almugasab from '@/assets/brands/almugasab.png.asset.json';
 import alzahra from '@/assets/brands/alzahra-baz.png.asset.json';
@@ -25,6 +26,7 @@ import roaya from '@/assets/brands/roaya.png.asset.json';
 import saabeel from '@/assets/brands/saabeel.png.asset.json';
 import sada from '@/assets/brands/sada.png.asset.json';
 import safa from '@/assets/brands/safa.png.asset.json';
+import safeCam from '@/assets/brands/safe-cam.png.asset.json';
 import sanad from '@/assets/brands/sanad.png.asset.json';
 import sharry from '@/assets/brands/sharry.png.asset.json';
 import shefaa from '@/assets/brands/shefaa.png.asset.json';
@@ -35,8 +37,9 @@ import talaa from '@/assets/brands/talaa.png.asset.json';
 import boldera from '@/assets/brands/boldera.png.asset.json';
 import transition from '@/assets/brands/transition.png.asset.json';
 
-/** `light: true` = the logo artwork itself is light/white, so it needs a dark tile */
+/** Light artwork stays uninverted; darker artwork is lifted for contrast on the dark strip. */
 const brands: { name: string; src: string; light?: boolean }[] = [
+  { name: 'Arcadium', src: arcadium.url },
   { name: '3arrafni', src: arrafni.url },
   { name: 'Almugasab', src: almugasab.url, light: true },
   { name: 'Alzahra Baz Jewelry', src: alzahra.url, light: true },
@@ -63,6 +66,7 @@ const brands: { name: string; src: string; light?: boolean }[] = [
   { name: 'Saabeel', src: saabeel.url },
   { name: 'SADA Agency', src: sada.url, light: true },
   { name: 'SAFA Student Services', src: safa.url },
+  { name: 'Safe Cam', src: safeCam.url },
   { name: 'Sanad', src: sanad.url },
   { name: 'Sharry', src: sharry.url },
   { name: 'Shefaa Misr', src: shefaa.url },
@@ -76,6 +80,7 @@ const brands: { name: string; src: string; light?: boolean }[] = [
 
 export const BrandsMarquee = () => {
   const loop = [...brands, ...brands];
+  const assetOrigin = import.meta.env.DEV ? 'https://kamalnagy.lovable.app' : '';
 
   return (
     <section className="py-10 md:py-14 border-y border-border/50 bg-muted/50 overflow-hidden">
@@ -97,12 +102,12 @@ export const BrandsMarquee = () => {
               className="group flex-shrink-0 flex h-20 w-32 md:h-24 md:w-40 items-center justify-center px-3 md:px-5"
             >
               <img
-                src={brand.src}
+                src={`${assetOrigin}${brand.src}`}
                 alt={`${brand.name} logo`}
                 title={brand.name}
                 loading="lazy"
                 decoding="async"
-                className="max-h-14 md:max-h-16 w-auto max-w-[132px] object-contain grayscale opacity-85 brightness-110 contrast-110 transition-all duration-300 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-110 group-hover:brightness-125 group-hover:contrast-115"
+                className={`max-h-16 md:max-h-20 w-auto max-w-[150px] object-contain grayscale opacity-100 transition-all duration-300 group-hover:grayscale-0 group-hover:invert-0 group-hover:scale-110 group-hover:brightness-110 group-hover:contrast-110 ${brand.light ? 'brightness-125 contrast-125' : 'invert brightness-125 contrast-125'}`}
               />
             </div>
           ))}
