@@ -15,9 +15,9 @@ export const Contact = () => {
           </p>
         </div>
         
-        <div className="max-w-4xl mx-auto px-2">
+        <div className="max-w-2xl mx-auto px-2">
           <div className="bg-card/50 backdrop-blur-lg rounded-2xl md:rounded-3xl p-4 md:p-12 hover:bg-card/70 transition-all duration-500 border border-border">
-            <div className="grid md:grid-cols-2 gap-6 md:gap-12">
+            <div className="grid grid-cols-1 gap-6 md:gap-12">
               <div>
                 <h3 className="text-xl md:text-2xl font-semibold text-foreground mb-6 md:mb-8">Get In Touch</h3>
                 <div className="space-y-4 md:space-y-6">
@@ -89,35 +89,6 @@ export const Contact = () => {
                 </div>
               </div>
               
-              <div className="bg-muted/20 rounded-xl md:rounded-2xl p-4 md:p-8 border border-border">
-                <h4 className="text-lg md:text-xl font-semibold text-foreground mb-4 md:mb-6">What I Offer</h4>
-                <ul className="space-y-3 md:space-y-4 text-muted-foreground">
-                  <li className="flex items-start space-x-2 md:space-x-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-gradient-start to-gradient-middle rounded-full mt-1.5 md:mt-2 flex-shrink-0"></div>
-                    <span className="text-sm md:text-base">SEO & Web Content Writing</span>
-                  </li>
-                  <li className="flex items-start space-x-2 md:space-x-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-gradient-start to-gradient-middle rounded-full mt-1.5 md:mt-2 flex-shrink-0"></div>
-                    <span className="text-sm md:text-base">Content Strategy & Website Structure</span>
-                  </li>
-                  <li className="flex items-start space-x-2 md:space-x-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-gradient-start to-gradient-middle rounded-full mt-1.5 md:mt-2 flex-shrink-0"></div>
-                    <span className="text-sm md:text-base">E-commerce & Conversion Copy</span>
-                  </li>
-                  <li className="flex items-start space-x-2 md:space-x-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-gradient-start to-gradient-middle rounded-full mt-1.5 md:mt-2 flex-shrink-0"></div>
-                    <span className="text-sm md:text-base">Scriptwriting & Brand Messaging</span>
-                  </li>
-                  <li className="flex items-start space-x-2 md:space-x-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-gradient-start to-gradient-middle rounded-full mt-1.5 md:mt-2 flex-shrink-0"></div>
-                    <span className="text-sm md:text-base">Research-Driven Bilingual Content</span>
-                  </li>
-                  <li className="flex items-start space-x-2 md:space-x-3">
-                    <div className="w-2 h-2 bg-gradient-to-r from-gradient-start to-gradient-middle rounded-full mt-1.5 md:mt-2 flex-shrink-0"></div>
-                    <span className="text-sm md:text-base">Social Media & Campaign Copywriting</span>
-                  </li>
-                </ul>
-              </div>
             </div>
           </div>
         </div>

@@ -16,50 +16,42 @@ export const About = () => {
     {
       icon: Search,
       title: 'SEO & Content Optimization',
-      description:
-        'Keyword research, on-page SEO, content auditing, meta tags and internal linking strategies that grow organic visibility.',
+      description: 'Keyword research and on-page optimization for Arabic and English pages.',
     },
     {
       icon: LayoutTemplate,
       title: 'Content Strategy & Structure',
-      description:
-        'Website content structuring, search-intent mapping, messaging frameworks, editorial calendars and CRO-driven copy.',
+      description: 'Site maps, page structure and content plans built around search intent.',
     },
     {
       icon: PenTool,
       title: 'Copywriting',
-      description:
-        'Persuasive, clear copy for ads, landing pages, product descriptions, social content and brand communications that drive action.',
+      description: 'Clear, persuasive copy for websites, e-commerce and ads.',
     },
     {
       icon: MousePointerClick,
       title: 'UX Content',
-      description:
-        'User-centered microcopy, landing page content, product flows and interface language built for clarity, guidance and conversion.',
+      description: 'Microcopy and page flow that guide visitors to act.',
     },
     {
       icon: Clapperboard,
       title: 'Scriptwriting',
-      description:
-        'Motion-graphics scripts, video storyboards, ad scripts and campaign narratives that capture attention and deliver a message.',
+      description: 'Scripts and concepts for brand video ads.',
     },
     {
       icon: MessageSquareQuote,
       title: 'Brand & Campaign Messaging',
-      description:
-        'Tone-of-voice development, campaign messaging, company profiles and brand documents that define how a brand speaks.',
+      description: 'Consistent voice and messaging across campaigns.',
     },
     {
       icon: BarChart3,
       title: 'Analytics & Reporting',
-      description:
-        'Google Analytics, Search Console, SEMrush and Ahrefs to measure performance and steer content decisions with data.',
+      description: 'Tracking results with Search Console and organic data.',
     },
     {
       icon: Sparkles,
       title: 'Research-Driven Accuracy',
-      description:
-        'A legal and economic research background that brings structure, credibility and depth to every piece of content.',
+      description: 'Sourced, fact-checked content backed by legal and academic research.',
     },
   ];
 
@@ -75,8 +67,11 @@ export const About = () => {
           </h2>
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
             I believe the right words do more than inform .. they move people.
-            I work at the intersection of SEO, storytelling, and research, creating Arabic and English content that is built to be found, understood, and acted on. With 2+ years in SEO and web content, backed by 7+ years of legal and economic research, I bring structure, strategy, and depth to everything from websites and e-commerce content to campaigns, scripts, and brand messaging.
+            I work at the intersection of SEO, storytelling, and research, creating Arabic and English content that is built to be found, understood, and acted on. With 3+ years in SEO and web content, backed by 7+ years of legal and economic research, I bring structure, strategy, and depth to everything from websites and e-commerce content to campaigns, scripts, and brand messaging.
           </p>
+          <blockquote className="mt-5 mx-auto max-w-2xl border-l-2 border-primary/50 pl-4 text-left text-sm italic text-muted-foreground/90">
+            “The right words, at the right time, can open doors, change minds, and build empires.”
+          </blockquote>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
             <a
               href="#contact"
@@ -89,7 +84,7 @@ export const About = () => {
               className="border-2 border-secondary text-secondary px-6 py-3 rounded-full font-semibold hover:bg-secondary hover:text-secondary-foreground transform transition-all duration-300 flex items-center justify-center space-x-2"
             >
               <Award className="w-5 h-5" />
-              <span>Recommendations</span>
+              <span>View Recommendations</span>
             </button>
           </div>
         </div>
@@ -120,7 +115,10 @@ export const About = () => {
               <div className="shrink-0 w-10 h-10 rounded-lg bg-gradient-to-br from-gradient-start to-gradient-middle flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
                 <item.icon className="w-5 h-5 text-background" />
               </div>
-              <h3 className="text-sm font-semibold text-foreground leading-tight">{item.title}</h3>
+              <div className="min-w-0">
+                <h3 className="text-sm font-semibold text-foreground leading-tight">{item.title}</h3>
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{item.description}</p>
+              </div>
             </div>
           ))}
         </div>

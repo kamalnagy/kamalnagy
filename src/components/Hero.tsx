@@ -71,11 +71,7 @@ export const Hero = () => {
             
             <p className="text-lg md:text-xl mb-4 font-light">
               <span className="bg-gradient-to-r from-gold-frame via-gold-frame-light to-gold-frame bg-clip-text text-transparent font-medium">
-                Bilingual SEO & Web Content Writer | Digital Content Creator
-              </span>
-              <br />
-              <span className="bg-gradient-to-r from-gradient-start via-gradient-middle to-gradient-end bg-clip-text text-transparent font-medium">
-                Freelancer Academic Legal Researcher
+                SEO Content Writer & Digital Brand Content Creator
               </span>
             </p>
             
@@ -111,8 +107,7 @@ export const Hero = () => {
             </div>
             
             <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
-              "The right words, at the right time, can open doors, change minds, and build empires." 
-              As a bilingual SEO content writer and legal researcher, I believe in the power of words not just to communicate, but to connect, influence, and drive action. With 2+ years in SEO-driven content and 7+ years in legal and academic research, I combine creativity, strategy, and research to create content with purpose.
+              I write bilingual Arabic/English SEO content built to rank and convert, with 3+ years in SEO content and 7+ years in legal and academic research.
             </p>
             </div>
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-4 sm:space-y-0 sm:space-x-4 flex-wrap">

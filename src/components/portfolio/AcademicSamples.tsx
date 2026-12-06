@@ -98,8 +98,8 @@ export const AcademicSamples = () => {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious aria-label="Previous academic sample" />
-            <CarouselNext aria-label="Next academic sample" />
+            <CarouselPrevious className="left-2 md:-left-12" aria-label="Previous academic sample" />
+            <CarouselNext className="right-2 md:-right-12" aria-label="Next academic sample" />
           </Carousel>
         </div>
       </div>

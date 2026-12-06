@@ -45,7 +45,7 @@ export const ReviewsSection = ({
       <div className="flex justify-center mt-6">
         <Button asChild>
           <a href="https://khamsat.com/user/kamalnagy/reviews" target="_blank" rel="noopener noreferrer">
-            For more
+            Read more Khamsat reviews
           </a>
         </Button>
       </div>
