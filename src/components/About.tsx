@@ -109,13 +109,13 @@ export const About = () => {
           {pillars.map((item, index) => (
             <div
               key={item.title}
-              className="group flex items-center gap-4 bg-card/50 backdrop-blur-lg rounded-xl px-5 py-4 border border-border transition-all duration-300 hover:bg-card/70 hover:-translate-y-1 hover:shadow-2xl hover:border-accent"
+              className="group flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-4 bg-card/50 backdrop-blur-lg rounded-xl px-5 py-4 border border-border transition-all duration-300 hover:bg-card/70 hover:-translate-y-1 hover:shadow-2xl hover:border-accent"
               style={{ animationDelay: `${index * 120}ms` }}
             >
               <div className="shrink-0 w-10 h-10 rounded-lg bg-gradient-to-br from-gradient-start to-gradient-middle flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
                 <item.icon className="w-5 h-5 text-background" />
               </div>
-              <div className="min-w-0">
+              <div className="min-w-0 w-full">
                 <h3 className="text-sm font-semibold text-foreground leading-tight">{item.title}</h3>
                 <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{item.description}</p>
               </div>

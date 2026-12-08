@@ -61,7 +61,7 @@ export const websitesData: WebsiteData[] = [
   },
   {
     name: 'Sharry Platform',
-    url: 'https://sharryplatform.com/',
+    url: 'https://gosharry.com/',
     screenshot: sharryImg,
     description: 'Structured the website content for this e-commerce management platform.',
     role: 'Content Architecture & SEO',

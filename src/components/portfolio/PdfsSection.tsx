@@ -43,11 +43,11 @@ export const PdfsSection = () => {
               href={pdf.pdfUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Open ${pdf.title} PDF`}
+              aria-label={`Open ${pdf.title} ${pdf.pdfUrl.includes('/drive/folders/') ? 'folder' : 'PDF'}`}
               className={`relative block aspect-[16/10] overflow-hidden ${pdf.logoBgClass ?? 'bg-muted'}`}
             >
               <img loading="lazy" decoding="async" src={pdf.logo}
-                alt={`${pdf.company} cover — click to open PDF`}
+                alt={`${pdf.company} cover — click to open ${pdf.pdfUrl.includes('/drive/folders/') ? 'folder' : 'PDF'}`}
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
               {/* Hover overlay with view-pdf hint */}
@@ -80,7 +80,7 @@ export const PdfsSection = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-xs md:text-sm font-semibold text-primary hover:text-primary/80 transition-colors"
               >
-                Open document
+                {pdf.pdfUrl.includes('/drive/folders/') ? 'Open folder' : 'Open document'}
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>
